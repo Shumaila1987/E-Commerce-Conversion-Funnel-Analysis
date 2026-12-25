@@ -73,7 +73,10 @@ Every percentage point you improve at the top of the funnel multiplies all the w
 The RetailRocket e-commerce dataset file is quite large (over 500MB), so I haven't included it directly in this repository. You can download the full original dataset here:
  
 RetailRocket Recommender System Dataset
-/kaggle/working/
+
+
+https://www.kaggle.com/code/shumailazubair/retailrocket-funnel-analysis/edit
+
  
 Files used from the dataset:
  
