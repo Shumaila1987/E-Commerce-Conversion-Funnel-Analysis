@@ -1,4 +1,4 @@
-# -E-Commerce-Conversion-Funnel-Analysis
+# E-Commerce-Conversion-Funnel-Analysis
 
  About This Project
  
