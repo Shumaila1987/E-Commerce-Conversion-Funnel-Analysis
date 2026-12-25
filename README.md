@@ -1,5 +1,18 @@
 # E-Commerce-Conversion-Funnel-Analysis
 
+### 📸 Dashboard Previews
+
+#### Part 1: Concept Funnel — Ideal Customer Journey
+![Concept Funnel](Funnel_Analysis1.png)
+
+#### Part 2: Real Data Funnel — RetailRocket
+![Real Data Funnel](Funnel_Analysis2.png)
+
+---
+
+## 📝 About This Project
+...
+
  About This Project
  
 Conversion rates aren't just percentages — they tell you where your business is losing customers and where you're doing well. I built this project in two parts to compare how we expect customers to convert, against what actually happens in the real world. Understanding the difference changes how you approach business decisions.
